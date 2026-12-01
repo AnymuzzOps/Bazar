@@ -97,7 +97,7 @@
   inset: 0;
   z-index: -1;
   background: url('../fondo.webp') center / cover no-repeat;
-  opacity: .5;
+  opacity: .75;
 }
 .hero-inner {
   display: grid;
