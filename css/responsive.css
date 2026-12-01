@@ -15,9 +15,6 @@
 }
 
 @media (max-width: 47.99rem) {
-  .hero-inner { grid-template-columns: minmax(0, 1fr); }
-  .hero-media { aspect-ratio: 4 / 3; }
-  .hero-description { max-width: 35ch; }
   .conditions-grid { grid-template-columns: 1fr; }
   .about { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem .9rem; }
@@ -28,7 +25,6 @@
   .header-inner .brand strong { font-size: 1.19rem; }
   .header-inner .brand small { font-size: .57rem; }
   .header-inner .icon-button { width: 2.6rem; }
-  .hero-actions .button { padding-inline: .65rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
