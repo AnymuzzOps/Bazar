@@ -12,17 +12,16 @@
   <meta property="og:site_name" content="El Bazar de Vanellope">
   <meta property="og:title" content="El Bazar de Vanellope | Prendas únicas. Nuevas historias.">
   <meta property="og:description" content="Ropa casual para todos los días y piezas especiales que merecen una nueva oportunidad.">
-  <meta property="og:image" content="fondo.webp">
-  <meta property="og:image:alt" content="Fondo floral en tonos pastel">
+  <meta property="og:image" content="assets/hero/hero-minimalista.webp">
+  <meta property="og:image:alt" content="Perchero de madera con prendas juveniles de El Bazar de Vanellope">
   <title>El Bazar de Vanellope | Ropa casual</title>
   <link rel="icon" href="assets/logo/vanellope.svg" type="image/svg+xml">
-  <link rel="preload" href="fondo.webp" as="image" fetchpriority="high">
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/responsive.css">
   <link rel="stylesheet" href="css/shop.css">
-  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/hero.css?v=minimalista">
   <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -61,19 +60,17 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-inner wrap">
         <div class="hero-content">
+          <p class="hero-eyebrow">MODA CON PERSONALIDAD</p>
           <h1 id="hero-title">El Bazar de<br>Vanellope</h1>
           <p class="hero-tagline">Prendas únicas. Nuevas historias.</p>
-          <p class="hero-description">Ropa para todos los días, piezas especiales y prendas que merecen una nueva oportunidad.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#colecciones">Explorar colecciones</a>
-            <a class="button button-outline" href="#unicas">Ver prendas únicas</a>
-          </div>
+          <a class="button button-primary hero-cta" href="#colecciones">Explorar colección</a>
         </div>
         <picture class="hero-media">
-          <source media="(max-width: 767px)" srcset="assets/hero/hero-movil.webp?v=juvenil">
-          <img src="assets/hero/hero.webp?v=juvenil" alt="Perchero de boutique con vestidos floreados, prendas de mezclilla y blusas de colores" width="1440" height="960">
+          <source media="(max-width: 767px)" srcset="assets/hero/hero-minimalista-movil.webp">
+          <img src="assets/hero/hero-minimalista.webp" alt="Perchero de madera con un vestido floreado, prendas de mezclilla y blusas en tonos pastel" width="1440" height="960" fetchpriority="high">
         </picture>
       </div>
+      <p class="hero-note">✿ Una selección especial para cada estilo ✿</p>
     </section>
 
     <section class="wrap section conditions" id="categorias" aria-labelledby="conditions-title">

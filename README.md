@@ -17,7 +17,7 @@ Abre [http://localhost:8000](http://localhost:8000). El servidor HTTP permite ca
 - `js/products.js` contiene las fichas. Agrega un identificador irrepetible, precio entero en CLP, categoría, estado, talla, color y al menos una foto local con texto alternativo. Completa medidas, material, marca y señales de uso a partir de información verificada. Incluye tomas de frente, espalda y detalles cuando estén disponibles.
 - `prendaUnica` es independiente del estado. Usa una unidad de stock para una prenda única disponible y cero al agotarse. Ajusta `disponible` al actualizar el inventario.
 - Usa `js/config.js` para el número público de WhatsApp con código de país y para la URL de Instagram. Con el número pendiente, el carrito permite preparar y copiar el mensaje de consulta.
-- La portada usa `fondo.webp`, proporcionado para el sitio. La sección sobre el bazar usa una imagen editorial generada. Las imágenes de [productos](assets/productos/FUENTES.md) y de [categorías](assets/categorias/FUENTES.md) representan estilos de referencia y tienen sus propias notas de procedencia.
+- La portada y la sección sobre el bazar usan imágenes editoriales generadas. Las imágenes de [productos](assets/productos/FUENTES.md) y de [categorías](assets/categorias/FUENTES.md) representan estilos de referencia y tienen sus propias notas de procedencia.
 - DM Sans y Playfair Display se sirven localmente bajo SIL Open Font License. Sus textos de licencia están en `assets/fonts/`.
 
 ## Publicar
