@@ -1,23 +1,14 @@
 .hero {
   position: relative;
   isolation: isolate;
-  background: var(--sand);
+  background: #e6d5c1;
   color: var(--espresso);
-}
-
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  background: url('../fondo.webp') center / cover no-repeat;
-  opacity: .75;
 }
 
 .hero-content {
   padding: clamp(1.1rem, 2vw, 1.75rem);
   border-radius: var(--radius);
-  background: var(--cream);
+  background: #fff8ef;
 }
 
 .hero-inner {
