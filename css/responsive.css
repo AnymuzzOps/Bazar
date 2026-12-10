@@ -1,4 +1,6 @@
 @media (max-width: 59.99rem) {
+  html { scroll-padding-top: calc(4.35rem + 1px); }
+  .site-header--main { position: sticky; inset-block-start: 0; z-index: 5; }
   .header-inner {
     width: calc(100% - 1rem);
     min-height: 4.35rem;
@@ -8,9 +10,21 @@
   .brand { margin-inline: auto; }
   .site-footer .brand, .policy-header .brand { margin-inline: 0; }
   .menu-button { display: inline-grid; }
-  .site-nav { display: none; grid-column: 1 / -1; grid-row: 2; padding: .55rem .7rem 1rem; }
+  .site-nav {
+    position: absolute;
+    inset: 100% 0 auto;
+    display: none;
+    max-height: calc(100vh - 7.85rem - 1px);
+    max-height: calc(100dvh - 7.85rem - 1px);
+    overflow-y: auto;
+    overscroll-behavior-y: contain;
+    padding: .55rem max(.7rem, var(--gutter)) 1rem;
+    background: var(--ivory);
+    border-bottom: 1px solid var(--line);
+    color: var(--espresso);
+  }
   .menu-button[aria-expanded="true"] ~ .site-nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .3rem 1rem; }
-  .site-nav a { display: flex; align-items: center; min-height: 2.75rem; white-space: normal; }
+  .site-nav a { display: flex; align-items: center; min-height: 2.75rem; color: inherit; white-space: normal; }
   .header-actions { grid-column: 3; grid-row: 1; }
 }
 

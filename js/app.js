@@ -429,20 +429,50 @@ for (const contact of document.querySelectorAll("[data-contact]")) {
 const menu = document.querySelector("[data-menu]");
 const navigation = menu && document.getElementById(menu.getAttribute("aria-controls"));
 if (navigation) {
+  const mobile = window.matchMedia("(max-width: 59.99rem)");
+  const isMenuOpen = () => menu.getAttribute("aria-expanded") === "true";
+
   const setMenu = open => {
     menu.setAttribute("aria-expanded", String(open));
-    navigation.classList.toggle("is-open", open);
+    menu.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
   };
 
-  menu.addEventListener("click", () => setMenu(menu.getAttribute("aria-expanded") !== "true"));
+  menu.addEventListener("click", () => setMenu(!isMenuOpen()));
   navigation.addEventListener("click", event => {
-    if (event.target.closest("a")) setMenu(false);
+    const link = event.target.closest("a");
+    if (!link || !isMenuOpen()) return;
+
+    const target = document.getElementById(link.hash.slice(1));
+    if (target && target.tabIndex < 0 && !target.hasAttribute("tabindex")) {
+      target.setAttribute("tabindex", "-1");
+      target.addEventListener("blur", () => target.removeAttribute("tabindex"), { once: true });
+    }
+    target?.focus({ preventScroll: true });
+    setMenu(false);
+  });
+
+  const closeOutside = event => {
+    if (isMenuOpen() && !menu.contains(event.target) && !navigation.contains(event.target)) {
+      setMenu(false);
+    }
+  };
+  document.addEventListener("click", closeOutside);
+  const header = menu.closest(".site-header");
+  document.addEventListener("focusin", event => {
+    if (isMenuOpen() && !header.contains(event.target)) setMenu(false);
   });
   document.addEventListener("keydown", event => {
-    if (event.key === "Escape" && menu.getAttribute("aria-expanded") === "true") {
-      setMenu(false);
-      menu.focus();
-    }
+    if (event.key !== "Escape" || !isMenuOpen()) return;
+    event.preventDefault();
+    setMenu(false);
+    menu.focus();
+  });
+
+  mobile.addEventListener("change", event => {
+    const focused = document.activeElement;
+    setMenu(false);
+    if (event.matches && navigation.contains(focused)) menu.focus();
+    if (!event.matches && focused === menu) navigation.querySelector("a")?.focus();
   });
 }
 
