@@ -1,7 +1,7 @@
 .hero {
   position: relative;
   isolation: isolate;
-  background: #dce6ed;
+  background: var(--sand);
   color: var(--espresso);
 }
 
