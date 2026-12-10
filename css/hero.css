@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "Berkshire Swash";
+  src: url("../assets/fonts/berkshire-swash.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+
 .hero {
   position: relative;
   isolation: isolate;
@@ -28,9 +35,11 @@
   letter-spacing: .14em;
 }
 
-.hero h1 {
-  font-size: clamp(2.65rem, 1.8rem + 3.2vw, 4.5rem);
-  line-height: 1.02;
+#hero-title {
+  font-family: "Berkshire Swash", Georgia, serif;
+  font-size: clamp(2rem, 1.45rem + 2.1vw, 3.7rem);
+  font-weight: 400;
+  line-height: 1.08;
   letter-spacing: -.015em;
 }
 
