@@ -43,7 +43,7 @@
   line-height: 1.25;
 }
 .brand strong {
-  font-family: var(--serif);
+  font-family: var(--display);
   font-size: clamp(1.33rem, 1.1rem + .65vw, 1.74rem);
   font-weight: 600;
   line-height: 1;
@@ -53,7 +53,7 @@
 .site-nav a {
   padding-block: .35rem;
   color: var(--ink);
-  font-size: .875rem;
+  font: 600 1rem/1.55 var(--display);
   text-decoration: none;
   white-space: nowrap;
 }
@@ -93,8 +93,7 @@
   padding: .62rem 1.05rem;
   border: 1px solid transparent;
   border-radius: var(--radius);
-  font-size: .875rem;
-  font-weight: 700;
+  font: 600 1rem/1.4 var(--display);
   text-align: center;
   text-decoration: none;
   transition: color .18s, border-color .18s, background .18s;
@@ -144,7 +143,7 @@
 .site-footer { padding-top: 3.5rem; background: var(--espresso); color: var(--cream); }
 .footer-grid { display: grid; grid-template-columns: 1.35fr repeat(3, 1fr); align-items: start; gap: 1.5rem; padding-bottom: 2.25rem; }
 .footer-grid > * { display: grid; justify-items: start; gap: .5rem; }
-.footer-grid h2 { font: 700 1rem/1.4 var(--sans); letter-spacing: 0; color: #fff1dc; }
+.footer-grid h2 { font: 600 1.125rem/1.4 var(--display); letter-spacing: 0; color: #fff1dc; }
 .footer-grid a:not(.brand), .footer-grid .contact-channel { font-size: .9rem; color: #f4e5d1; text-underline-offset: .25rem; }
 .footer-grid a:not(.brand):hover { color: #fff8ed; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem; border-top: 1px solid #947359; padding-block: 1.1rem; color: #ebd4bd; font-size: .8125rem; }
