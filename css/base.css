@@ -7,7 +7,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--ivory);
-  font-family: var(--sans);
+  font-family: var(--font-body);
   font-size: 1rem;
   line-height: 1.55;
 }
@@ -17,7 +17,7 @@ button { color: inherit; }
 button:enabled { cursor: pointer; }
 img { display: block; max-width: 100%; }
 p, h1, h2, h3 { margin: 0; }
-h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.1; }
+h1, h2, h3 { font-family: var(--font-ui); font-weight: 600; line-height: 1.1; }
 h2 { font-size: clamp(2rem, 1.37rem + 2.25vw, 3.55rem); letter-spacing: -.015em; }
 :focus-visible { outline: 2px solid var(--leather); outline-offset: 4px; }
 [hidden] { display: none !important; }
